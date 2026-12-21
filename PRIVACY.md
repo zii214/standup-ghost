@@ -1,0 +1,3 @@
+# Standup Ghost — Privacy Policy
+
+Standup Ghost is a Jira Forge app. It reads open Jira issues (key, summary, status, assignee, last-updated date) in the installing site using read-only scopes (read:jira-work, read:jira-user) to build a stale-issue standup digest. Once a day it stores the latest digest (issue keys, summaries, and assignee display names) in Atlassian Forge Key-Value Store (storage:app) inside the installing site; each run overwrites the previous digest. No data is sent to any external server, no analytics or tracking is used, and no data is sold or shared. Removing the app removes its stored digest. Contact: zurrahman240@gmail.com. Last updated: 21 December 2026.
